@@ -1,5 +1,7 @@
 # Bring the Tree Home 🎄
 
+▶ Play it here: https://joannavasileiou.github.io/christmas-game/
+
 A small Christmas game for the browser, in Greek and English.
 
 1. **The hill:** climb up and chop the tree. Tap when the light is in the middle for a stronger chop.
